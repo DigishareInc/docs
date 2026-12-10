@@ -24,7 +24,7 @@ The video shows a WhatsApp template, from picking the channel to sending it to M
 
 ### Click "+"
 
-At the top of the screen, click **+**, then **Message template**. You can also open **Message Templates** and click **New template (builder)**.
+At the top of the screen, click **+**, then **Message template**. You can also open **Templates** in the menu (**Marketing** section) and click **Create**.
 
 ### Choose the first channel
 
@@ -48,7 +48,11 @@ Click **Create template**. For a WhatsApp template, click **Save & send to Meta*
 A **"… to fix"** counter at the top lists what is missing before sending. Click it, then click a line to jump to the field.
 ::
 
-## Compare the channels
+::note
+Need the old editor? Click **Old message builder** in the editor. In the **WhatsApp** tab of **Templates**, the **▾** menu next to **Create** also offers the **Old form**.
+::
+
+## Compare
 
 | | WhatsApp template | WhatsApp message | Telegram | SMS | E-mail |
 | :--- | :--- | :--- | :--- | :--- | :--- |

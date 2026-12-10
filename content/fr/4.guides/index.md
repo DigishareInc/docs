@@ -5,6 +5,12 @@ description: Des guides pas à pas pour utiliser les écrans de Digishare, avec 
 ---
 
 ::card-group
+::card{title="Découvrir la nouvelle interface" icon="i-lucide-layout-dashboard" to="/fr/guides/new-interface"}
+Le nouveau menu, les onglets, la langue, l'éditeur de modèles et le solde en haut de l'écran.
+::
+::card{title="Ce que votre solde permet encore d'envoyer" icon="i-lucide-wallet" to="/fr/guides/balance-left"}
+Combien de messages WhatsApp votre solde peut encore payer, par catégorie et par pays.
+::
 ::card{title="Exporter les tickets vers Excel" icon="i-mdi-microsoft-excel" to="/fr/guides/export-tickets"}
 Choisissez les colonnes, les données personnalisées et l'ordre, puis téléchargez un fichier Excel.
 ::

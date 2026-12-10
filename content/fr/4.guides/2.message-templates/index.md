@@ -24,7 +24,7 @@ La vidéo montre un modèle WhatsApp, du choix du canal jusqu'à l'envoi à Meta
 
 ### Cliquez sur « + »
 
-En haut de l'écran, cliquez sur **+**, puis sur **Modèle de message**. Vous pouvez aussi ouvrir **Modèles de messages** et cliquer sur **New template (builder)**.
+En haut de l'écran, cliquez sur **+**, puis sur **Modèle de message**. Vous pouvez aussi ouvrir **Templates** dans le menu (partie **Marketing**) et cliquer sur **Créer**.
 
 ### Choisissez le premier canal
 
@@ -46,6 +46,10 @@ Cliquez sur **Créer le modèle**. Pour un modèle WhatsApp, cliquez sur **Enreg
 
 ::tip
 Un compteur **« … à corriger »** en haut liste ce qui manque avant l'envoi. Cliquez dessus, puis sur une ligne, pour aller au bon champ.
+::
+
+::note
+Besoin de l'ancien éditeur ? Cliquez sur **Ancien éditeur de messages** dans l'éditeur. Dans l'onglet **WhatsApp** de **Templates**, le menu **▾** à côté de **Créer** propose aussi l'**Ancien formulaire**.
 ::
 
 ## Comparer les canaux

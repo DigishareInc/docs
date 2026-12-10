@@ -5,6 +5,12 @@ description: Step-by-step guides to the Digishare screens, with a video for each
 ---
 
 ::card-group
+::card{title="Discover the new interface" icon="i-lucide-layout-dashboard" to="/en/guides/new-interface"}
+The new menu, the tabs, the language, the template editor and the balance at the top of the screen.
+::
+::card{title="What your balance still pays for" icon="i-lucide-wallet" to="/en/guides/balance-left"}
+How many WhatsApp messages your balance can still pay for, by category and by country.
+::
 ::card{title="Export tickets to Excel" icon="i-mdi-microsoft-excel" to="/en/guides/export-tickets"}
 Choose the columns, the custom data and their order, then download an Excel file.
 ::
