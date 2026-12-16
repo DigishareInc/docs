@@ -17,4 +17,7 @@ Choose the columns, the custom data and their order, then download an Excel file
 ::card{title="Create a message template" icon="i-mdi-file-document-edit-outline" to="/en/guides/message-templates"}
 WhatsApp, Telegram, SMS and e-mail: the steps, the rules and a comparison of the channels.
 ::
+::card{title="Connect Facebook and Instagram" icon="i-lucide-share-2" to="/en/guides/connect-facebook-instagram"}
+The right company, only your accounts, and the mistakes to avoid.
+::
 ::

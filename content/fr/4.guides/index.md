@@ -17,4 +17,7 @@ Choisissez les colonnes, les données personnalisées et l'ordre, puis télécha
 ::card{title="Créer un modèle de message" icon="i-mdi-file-document-edit-outline" to="/fr/guides/message-templates"}
 WhatsApp, Telegram, SMS et e-mail : les étapes, les règles et une comparaison des canaux.
 ::
+::card{title="Connecter Facebook et Instagram" icon="i-lucide-share-2" to="/fr/guides/connect-facebook-instagram"}
+La bonne société, vos comptes seulement, et les erreurs à éviter.
+::
 ::
