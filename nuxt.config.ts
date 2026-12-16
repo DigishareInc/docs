@@ -39,6 +39,8 @@ export default defineNuxtConfig({
       }
     },
   },
+  // the sitemap of @nuxtjs/sitemap fails the build without it
+  site: { url: "https://digishareinc.github.io", name: "Digishare Documentation" },
   robots: {
     robotsTxt: false,
   },

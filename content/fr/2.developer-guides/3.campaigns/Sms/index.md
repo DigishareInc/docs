@@ -53,26 +53,38 @@ variables:
 headers:
   Authorization: Bearer {token}
   Content-Type: application/json
-body:
-  title: Campagne Ventes Flash SMS
-  channel: sms
-  sender_label_id: "{senderId}"
-  message_type_id: "{messageTypeId}"
-  message_template:
-    template:
-      channels:
-        sms:
-          content: "Bonjour {{first_name}}, utilisez le code {{promo_code}} pour -20% sur votre commande !"
-  recipients:
-    - mobile: "212671791198"
-      first_name: "Youssef"
-      promo_code: "SAVE20"
-    - mobile: "212661234567"
-      first_name: "Sarah"
-      promo_code: "PROMO20"
-  global_data:
-    first_name: "%recipient.first_name%"
-    promo_code: "%recipient.promo_code%"
+body: |-
+  {
+    "title": "Campagne Ventes Flash SMS",
+    "channel": "sms",
+    "sender_label_id": "{senderId}",
+    "message_type_id": "{messageTypeId}",
+    "message_template": {
+      "template": {
+        "channels": {
+          "sms": {
+            "content": "Bonjour {{first_name}}, utilisez le code {{promo_code}} pour -20% sur votre commande !"
+          }
+        }
+      }
+    },
+    "recipients": [
+      {
+        "mobile": "212671791198",
+        "first_name": "Youssef",
+        "promo_code": "SAVE20"
+      },
+      {
+        "mobile": "212661234567",
+        "first_name": "Sarah",
+        "promo_code": "PROMO20"
+      }
+    ],
+    "global_data": {
+      "first_name": "%recipient.first_name%",
+      "promo_code": "%recipient.promo_code%"
+    }
+  }
 responseSample:
   status: success
   data:
