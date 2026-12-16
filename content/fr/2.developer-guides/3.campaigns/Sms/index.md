@@ -33,6 +33,7 @@ L'endpoint de campagne SMS accepte un objet JSON flexible conçu aussi bien pour
 | `global_data` | `object` | Optionnel | Pont de correspondance centralisé liant les champs des destinataires aux variables. |
 | `start_datetime` | `string` | Optionnel | Heure de début programmée pour la campagne au format ISO-8601. |
 | `notify_webhooks` | `boolean` | Optionnel | Déclenche des webhooks sur les événements de livraison lorsque défini sur `true`. |
+| `track_links` | `boolean` | Optionnel | Si `true`, chaque adresse (`http` ou `https`) du message est remplacée par un lien court propre à chaque destinataire. Les clics apparaissent dans le rapport de la campagne. Un lien court fait environ 43 caractères : il peut changer le nombre de SMS. |
 | `meta` | `object` | Optionnel | Métadonnées personnalisées au format JSON rattachées à la campagne. |
 
 ---

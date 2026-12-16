@@ -29,6 +29,7 @@ The campaign payload utilizes a structured JSON schema optimized for high-volume
 | `conversation_id` | `string` | Optional | Links to an existing thread or sets a trigger: `message-out`, `replay-button`, `any-reply`, or `conversed`. |
 | `start_datetime` | `string` | Optional | Scheduled start time for the campaign (ISO-8601 format). |
 | `notify_webhooks` | `boolean` | Optional | If `true`, triggers external webhooks for delivery and interaction events. |
+| `track_links` | `boolean` | Optional | If `true`, each address (`http` or `https`) of the message is replaced by a short link personal to each recipient. Clicks appear in the campaign report. In a Meta-approved template, only an address passed in a body variable is tracked. |
 | `meta` | `object` | Optional | A custom JSON object for internal analytics, IDs, or external references. |
 | `conversation_tags` | `array` | Optional | A list of labels to automatically apply to the generated conversations. |
 | `assign_ticket_handler_as_participant` | `boolean` | Optional | If `true`, automatically attaches the specified agent (`handler_id`) as a LiveChat room participant. |

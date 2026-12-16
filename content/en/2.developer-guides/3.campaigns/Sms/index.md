@@ -33,6 +33,7 @@ The SMS campaign endpoint accepts a flexible JSON payload designed for both one-
 | `global_data` | `object` | Optional | Centralized mapping bridge connecting recipient fields to template placeholders. |
 | `start_datetime` | `string` | Optional | Scheduled start time for the campaign in ISO-8601 format. |
 | `notify_webhooks` | `boolean` | Optional | Triggers delivery status webhooks when set to `true`. |
+| `track_links` | `boolean` | Optional | If `true`, each address (`http` or `https`) of the message is replaced by a short link personal to each recipient. Clicks appear in the campaign report. A short link is about 43 characters long, so it can change the number of SMS. |
 | `meta` | `object` | Optional | Custom key-value metadata attached to the campaign. |
 
 ---
