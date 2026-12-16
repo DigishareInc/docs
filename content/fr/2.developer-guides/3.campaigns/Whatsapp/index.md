@@ -29,6 +29,7 @@ La charge utile de la campagne utilise un schéma JSON structuré optimisé pour
 | `conversation_id` | `string` | Optionnel | Lie à un fil existant ou définit un déclencheur : `message-out`, `replay-button`, `any-reply` ou `conversed`. |
 | `start_datetime` | `string` | Optionnel | Heure de début planifiée de la campagne (format ISO-8601). |
 | `notify_webhooks` | `boolean` | Optionnel | Si `true`, déclenche les webhooks externes pour les événements de livraison et d'interaction. |
+| `track_links` | `boolean` | Optionnel | Si `true`, chaque adresse (`http` ou `https`) du message est remplacée par un lien court propre à chaque destinataire. Les clics apparaissent dans le rapport de la campagne. Dans un modèle approuvé par Meta, seule une adresse passée dans une variable du corps est suivie. |
 | `meta` | `object` | Optionnel | Un objet JSON personnalisé pour l'analyse interne, les IDs ou les références externes. |
 | `conversation_tags` | `array` | Optionnel | Une liste de labels à appliquer automatiquement aux conversations générées. |
 | `assign_ticket_handler_as_participant` | `boolean` | Optionnel | Si `true`, rattache automatiquement l'agent (`handler_id`) comme participant à la room de conversation LiveChat. |
