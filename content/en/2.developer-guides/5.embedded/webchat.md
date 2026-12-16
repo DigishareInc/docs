@@ -1,6 +1,7 @@
 ---
 title: Web Chat
 description: Add the Digishare chat bubble to any website with one code snippet. Visitors chat with your agents or your AI bot, no login needed.
+app_path: [/providers]
 ---
 
 The Web Chat puts a chat bubble on your website. Any visitor can open it and write to you, without an account or a login. Messages arrive in your Livechat inbox like a WhatsApp or Telegram conversation, and your agents or your ChatBot answer in real time.

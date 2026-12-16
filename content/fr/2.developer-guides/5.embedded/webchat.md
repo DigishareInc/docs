@@ -1,6 +1,7 @@
 ---
 title: Web Chat
 description: Ajoutez la bulle de chat Digishare sur n'importe quel site avec un seul code. Les visiteurs discutent avec vos agents ou votre bot IA, sans connexion.
+app_path: [/providers]
 ---
 
 Le Web Chat ajoute une bulle de chat sur votre site. N'importe quel visiteur peut l'ouvrir et vous écrire, sans compte ni connexion. Les messages arrivent dans votre boîte Livechat comme une conversation WhatsApp ou Telegram, et vos agents ou votre ChatBot répondent en temps réel.

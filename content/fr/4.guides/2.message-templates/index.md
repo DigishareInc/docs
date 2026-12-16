@@ -4,6 +4,8 @@ navigation:
 title: Créer un modèle de message
 description: Un seul écran pour écrire un message pour WhatsApp, Telegram, SMS et e-mail. Comparez les canaux et choisissez le bon.
 icon: i-mdi-file-document-edit-outline
+app_path: [/message_templates, /message_templates/create]
+keywords: [modèle, template, créer un modèle, create a template, canal, channel, ncreer template, nsawb template, nsayeb template, template jdid, modele dyal lmessage, نموذج رسالة, قالب, نصاوب قالب]
 ---
 
 Un **modèle de message** est un message prêt à l'emploi. Vous l'utilisez dans les campagnes, les automatisations et le chat. Un même modèle peut avoir **un texte par canal** : WhatsApp, Telegram, SMS et e-mail.

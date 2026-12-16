@@ -4,6 +4,8 @@ navigation:
 title: Export tickets to Excel
 description: Choose exactly which columns and custom data of your tickets to export, then download an Excel file.
 icon: i-mdi-microsoft-excel
+app_path: [/tickets]
+keywords: [exporter, export, excel, xlsx, télécharger, download, colonnes, columns, nexporter, nkhrej les tickets, n7mel les tickets, tickets f excel, telecharger tickets, تصدير, تذاكر, إكسل, نخرج التذاكر]
 ---
 
 The **advanced export** creates an Excel file (.xlsx) with **the columns you choose**: ticket fields, contact fields, and your tickets' **custom data** (the "Information" field), key by key.

@@ -12,6 +12,8 @@ jobs:
       contents: read
     steps:
       - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0 # mcp-index.json gives each page the day of its last commit
       - name: Setup Bun
         uses: oven-sh/setup-bun@v1
         with:

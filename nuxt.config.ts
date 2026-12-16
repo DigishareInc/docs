@@ -43,6 +43,7 @@ export default defineNuxtConfig({
     robotsTxt: false,
   },
   llms: {
-    domain: "https://digishareinc.github.io",
+    // with the site's base path: without it every link of llms.txt is a 404
+    domain: `https://digishareinc.github.io${(process.env.NUXT_APP_BASE_URL || "/").replace(/\/$/, "")}`,
   },
 });

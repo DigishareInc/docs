@@ -98,6 +98,20 @@ Write your content in Markdown in the `content/{locale}/` directory.
 - Use `.navigation.yml` for section configuration
 - Keep structure mirrored between `en/` and `fr/`
 
+### The assistant and the MCP server read these pages
+
+`bun run generate` also writes `mcp-index.json` (`scripts/mcp-index.ts`): every page, cut at its `##` headings. The in-app assistant
+and the MCP server at `/api/v1/mcp/docs` (both in calclytics) read it from the live site, about 10 minutes after a deploy. Nothing to copy.
+These front matter fields help them; all are optional:
+
+| Field | Meaning |
+| --- | --- |
+| `app_path` | The page(s) of the app the guide is about: `[/tickets]` |
+| `keywords` | Other words people type, Darija included: `[exporter, nexporter, تصدير]` |
+| `audience` | `client`, `admin` or `dev`. Default: `client` for `4.guides`, `dev` elsewhere |
+
+The video (`:guide-video`) and the day of the last commit are found by the script.
+
 ### MDC Components
 
 ```markdown

@@ -4,6 +4,7 @@ title: Overview
 description: Securely authenticate your requests using Personal Access Tokens or OAuth 2.0.
 icon: i-mdi-key
 navigation: true
+app_path: [/api-credentials]
 ---
 
 Secure access to the Digishare API is mandatory. We support two primary methods of authentication depending on your integration needs. All API requests must be made over **HTTPS**; calls made over plain HTTP will fail.

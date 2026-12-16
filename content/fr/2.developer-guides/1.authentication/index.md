@@ -4,6 +4,7 @@ title: Aperçu
 description: Authentifiez vos requêtes de manière sécurisée en utilisant des Jetons d'Accès Personnels ou OAuth 2.0.
 icon: i-mdi-key
 navigation: true
+app_path: [/api-credentials]
 ---
 
 L'accès sécurisé à l'API Digishare est obligatoire. Nous prenons en charge deux méthodes principales d'authentification selon vos besoins d'intégration. Toutes les requêtes API doivent être effectuées via **HTTPS** ; les appels effectués en HTTP simple échoueront.
