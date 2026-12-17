@@ -20,4 +20,10 @@ WhatsApp, Telegram, SMS et e-mail : les étapes, les règles et une comparaison 
 ::card{title="Connecter Facebook et Instagram" icon="i-lucide-share-2" to="/fr/guides/connect-facebook-instagram"}
 La bonne société, vos comptes seulement, et les erreurs à éviter.
 ::
+::card{title="Changer votre mot de passe" icon="i-lucide-key-round" to="/fr/guides/change-password"}
+Depuis le menu de votre profil, en haut à droite.
+::
+::card{title="Changer la période d'un tableau de bord" icon="i-lucide-calendar-range" to="/fr/guides/dashboard-period"}
+Aujourd'hui, 7 jours, 30 jours ou les dates de votre choix.
+::
 ::

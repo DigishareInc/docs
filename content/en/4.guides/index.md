@@ -20,4 +20,10 @@ WhatsApp, Telegram, SMS and e-mail: the steps, the rules and a comparison of the
 ::card{title="Connect Facebook and Instagram" icon="i-lucide-share-2" to="/en/guides/connect-facebook-instagram"}
 The right company, only your accounts, and the mistakes to avoid.
 ::
+::card{title="Change your password" icon="i-lucide-key-round" to="/en/guides/change-password"}
+From your profile menu, at the top right.
+::
+::card{title="Change the period of a dashboard" icon="i-lucide-calendar-range" to="/en/guides/dashboard-period"}
+Today, 7 days, 30 days or the dates you choose.
+::
 ::
