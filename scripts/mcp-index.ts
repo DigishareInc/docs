@@ -62,8 +62,8 @@ function playground(yaml: string): string {
 export function toSections(body: string, locale: string, site: string): { title: string | null; text: string }[] {
   const out: { title: string | null; lines: string[] }[] = [{ title: null, lines: [] }];
   const add = (line: string) => out[out.length - 1].lines.push(line);
-  // a link without its language is a 404 on the site: give it the page's own
-  const absolute = (to: string) => (/^\/(?!\/)/.test(to) ? `${site}${/^\/(fr|en)(\/|#|$)/.test(to) ? "" : `/${locale}`}${to}` : to);
+  // a page link without its language is a 404 on the site: give it the page's own. A file (image, video) has none
+  const absolute = (to: string) => (/^\/(?!\/)/.test(to) ? `${site}${/^\/(fr|en)(\/|#|$)|\.\w+$/.test(to) ? "" : `/${locale}`}${to}` : to);
   const lines = body.split("\n");
   let fence = "";
   for (let i = 0; i < lines.length; i++) {

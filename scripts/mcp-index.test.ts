@@ -11,7 +11,7 @@ test("a content file gets the address the site gives it", () => {
 test("components become plain markdown, code stays as written, links get the language and the site", () => {
   const [intro, api] = toSections(
     [
-      "::note", "See [auth](/developer-guides/authentication) and [fr](/fr/guides).", "::",
+      "::note", "See [auth](/developer-guides/authentication) and [fr](/fr/guides).", "![p](/docs/p.webp)", "::",
       '::card{icon="i" title="Start" to="/guides"}', "Text", "::",
       "## 1. API",
       "::api-playground", "---", "method: POST", "url: https://api.test/v1", "headers:", "  Authorization: Bearer T", "body:", "  a: 1", "---", "::",
@@ -19,7 +19,7 @@ test("components become plain markdown, code stays as written, links get the lan
     ].join("\n"),
     "en", SITE,
   );
-  expect(intro.text).toBe(`See [auth](${SITE}/en/developer-guides/authentication) and [fr](${SITE}/fr/guides).\n**[Start](${SITE}/en/guides)**\nText`);
+  expect(intro.text).toBe(`See [auth](${SITE}/en/developer-guides/authentication) and [fr](${SITE}/fr/guides).\n![p](${SITE}/docs/p.webp)\n**[Start](${SITE}/en/guides)**\nText`);
   expect(api.title).toBe("1. API");
   expect(api.text).toContain("POST https://api.test/v1\nAuthorization: Bearer T");
   expect(api.text).toContain("```md\n## not a heading\n::note\n```");
